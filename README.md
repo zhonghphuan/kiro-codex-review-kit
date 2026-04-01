@@ -1,5 +1,7 @@
 # Kiro Codex Review Kit
 
+[中文文档](./README.zh-CN.md)
+
 Reusable Kiro configuration for teams that want:
 
 - Claude Opus 4.6 to do the main implementation work in Kiro
