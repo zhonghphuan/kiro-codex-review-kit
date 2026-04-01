@@ -1,0 +1,13 @@
+{
+  "name": "codex-review-on-agent-stop",
+  "version": "1.0.0",
+  "enabled": true,
+  "description": "After an agent turn that changed files, ask Kiro to invoke the appropriate Codex reviewer for code or spec changes.",
+  "when": {
+    "type": "agentStop"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "If this session changed any files, choose the appropriate Codex reviewer now. Use `codex-reviewer` for source-code changes. Use `codex-spec-reviewer` for requirements, design, architecture, PRD, or other spec-like markdown files. If both changed materially, run both. Do not ask the user to relay context. Summarize actionable findings only. If no files changed, do nothing."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "codex": {
+      "command": "codex",
+      "args": [
+        "mcp-server",
+        "-c",
+        "analytics.enabled=false"
+      ],
+      "disabled": false
+    }
+  }
+}
